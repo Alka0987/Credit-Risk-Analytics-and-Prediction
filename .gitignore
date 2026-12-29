@@ -1,0 +1,42 @@
+﻿# Raw and processed datasets
+data/
+home-credit-default-risk/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+probe_test.txt
+
+# Keep only final deployment models
+models/*
+!models/final/
+models/final/*
+!models/final/*.json
+!models/final/candidate_b/
+!models/final/candidate_c/
+
+models/final/candidate_b/*
+!models/final/candidate_b/model.joblib
+!models/final/candidate_b/platt_calibrator.joblib
+
+models/final/candidate_c/*
+!models/final/candidate_c/model.joblib
+!models/final/candidate_c/platt_calibrator.joblib
+
+# Local recovered backup files
+recovered_preprocess.py
+recovered_train_models.py

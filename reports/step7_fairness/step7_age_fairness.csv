@@ -1,0 +1,9 @@
+Candidate,Group,Applicants,Defaults,Default_Rate_%,Approval_Rate_%,AIR_%
+Candidate_B,Under 35,16760,1793,10.7,29.53,57.62
+Candidate_B,35-50,23935,1951,8.15,38.16,74.46
+Candidate_B,50-62,15998,985,6.16,46.91,91.53
+Candidate_B,62+,4810,236,4.91,51.25,100.0
+Candidate_C,Under 35,16760,1793,10.7,27.8,53.74
+Candidate_C,35-50,23935,1951,8.15,39.21,75.8
+Candidate_C,50-62,15998,985,6.16,46.54,89.97
+Candidate_C,62+,4810,236,4.91,51.73,100.0

@@ -1,0 +1,29 @@
+{
+  "preferred_model": "Candidate_B_No_Marital_180feat",
+  "model_path": "models/step5_1/lightgbm_candidate_b_no_marital.joblib",
+  "calibrator_path": "models/step6_remediation_v1/candidate_b_platt_final.joblib",
+  "fallback_model": "Candidate_C_No_Marital_No_Age_177feat",
+  "fallback_model_path": "models/step5_1/lightgbm_candidate_c_no_marital_no_age.joblib",
+  "fallback_calibrator_path": "models/step6_remediation_v1/candidate_c_platt_final.joblib",
+  "pdo_parameters": {
+    "base_score": 600.0,
+    "base_good_bad_odds": 19.0,
+    "base_calibrated_pd": 0.05,
+    "pdo": 40.0,
+    "factor": 57.70780163555854,
+    "offset": 430.0828994622566,
+    "clip_min": 300,
+    "clip_max": 900
+  },
+  "risk_bands_calibrated_pd": {
+    "Low Risk": "< 0.05 (Score > 600)",
+    "Moderate Risk": "[0.05, 0.10) (Score 557-600)",
+    "High Risk": "[0.10, 0.20) (Score 510-556)",
+    "Very High Risk": ">= 0.20 (Score < 510)"
+  },
+  "illustrative_decision_policy": {
+    "approve": "Calibrated PD < 0.06 (Score >= 590) AND no high-exposure/uncertainty escalation",
+    "manual_review": "Calibrated PD in [0.06, 0.11) (Score 551-589) OR escalated low-PD cases",
+    "reject": "Calibrated PD >= 0.11 (Score <= 550)"
+  }
+}

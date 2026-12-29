@@ -1,0 +1,46 @@
+﻿{
+  "project": "Credit Risk Analytics & Prediction",
+  "step": 9,
+  "status": "Final model selection",
+  "selection_date": "2026-12-28",
+  "selected_model": {
+    "name": "Candidate_B_No_Marital_180feat",
+    "model_path": "models/final/candidate_b/model.joblib",
+    "calibrator": "Platt",
+    "calibrator_path": "models/final/candidate_b/platt_calibrator.joblib",
+    "feature_count": 180,
+    "roc_auc": 0.7681044648,
+    "pr_auc": 0.2559291192,
+    "brier_score": 0.0672299260,
+    "log_loss": 0.2431896954
+  },
+  "fallback_model": {
+    "name": "Candidate_C_No_Marital_No_Age_177feat",
+    "model_path": "models/final/candidate_c/model.joblib",
+    "calibrator": "Platt",
+    "calibrator_path": "models/final/candidate_c/platt_calibrator.joblib",
+    "feature_count": 177,
+    "roc_auc": 0.7659883075,
+    "pr_auc": 0.2550575836,
+    "brier_score": 0.0673206356,
+    "log_loss": 0.2437414849
+  },
+  "scorecard": {
+    "base_score": 600,
+    "base_calibrated_pd": 0.05,
+    "pdo": 40,
+    "clip_min": 300,
+    "clip_max": 900
+  },
+  "decision_policy": {
+    "approve": "PD < 0.06 and no escalation trigger",
+    "manual_review": "PD >= 0.06 and < 0.11, or escalation trigger",
+    "reject": "PD >= 0.11"
+  },
+  "limitations": [
+    "Validation metrics are from the existing untouched validation split.",
+    "External and temporal validation have not been established.",
+    "Fairness diagnostics are not proof of legal compliance.",
+    "Decision policy is illustrative and requires business and regulatory review."
+  ]
+}

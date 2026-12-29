@@ -1,0 +1,11 @@
+Candidate,Group,Applicants,Defaults,Default_Rate_%,Approval_Rate_%,AIR_%
+Candidate_B,Civil marriage,5963,576,9.66,37.21,76.88
+Candidate_B,Married,39279,3010,7.66,38.71,79.98
+Candidate_B,Separated,3930,355,9.03,43.05,88.95
+Candidate_B,Single / not married,9085,841,9.26,37.06,76.57
+Candidate_B,Widow,3246,183,5.64,48.4,100.0
+Candidate_C,Civil marriage,5963,576,9.66,36.59,74.23
+Candidate_C,Married,39279,3010,7.66,38.62,78.35
+Candidate_C,Separated,3930,355,9.03,43.89,89.04
+Candidate_C,Single / not married,9085,841,9.26,36.33,73.71
+Candidate_C,Widow,3246,183,5.64,49.29,100.0
